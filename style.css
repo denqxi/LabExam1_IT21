@@ -1,0 +1,34 @@
+h1 {
+    display: block;
+    font-size: 2rem;
+}
+
+.dark-border{
+    border: 2px solid #333333;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.row-container{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.row-container-button{
+    padding-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.row-text-area{
+    padding-top: 35px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
